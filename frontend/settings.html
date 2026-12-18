@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta name="description" content="Nexus settings — manage your profile, appearance, notifications and connected apps.">
+
+    <title>Settings — Nexus</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+
+
+<div class="shell">
+
+
+
+<!-- ============ same sidebar as index.html ================-->
+
+    <nav class="sidebar" aria-label="Workspace navigation">
+
+        <ul class="nav-list">
+
+            <li>
+
+                <a class="nav-link" href="index.html" aria-current="page" aria-label="Home" title="Home" >
+
+                    <span class="nav-icon" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Home</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Gmail" title="Gmail">
+
+                    <span class="nav-icon badge-gmail" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Gmail</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Calendar" title="Calendar">
+
+                    <span class="nav-icon badge-calendar" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Calendar</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Notion" title="Notion">
+
+                    <span class="nav-icon badge-notion" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 16V8l6 8V8"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Notion</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Slack" title="Slack">
+
+                    <span class="nav-icon badge-slack" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M10 7.5l-1 6M15 7.5l-1 6M8 9h8.5M7.5 12h8.5"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Slack</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="History" title="History">
+
+                    <span class="nav-icon" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8.3"/><path d="M3 3.5v4.8h4.8"/><path d="M12 7.5V12l3 2"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">History</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="settings.html" aria-label="Settings" title="Settings">
+
+                    <span class="nav-icon" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M10.31 5.21L10.35 2.64A9.5 9.5 0 0 1 13.65 2.64L13.69 5.21A7 7 0 0 1 15.61 6L17.45 4.22A9.5 9.5 0 0 1 19.78 6.55L18 8.39A7 7 0 0 1 18.79 10.31L21.36 10.35A9.5 9.5 0 0 1 21.36 13.65L18.79 13.69A7 7 0 0 1 18 15.61L19.78 17.45A9.5 9.5 0 0 1 17.45 19.78L15.61 18A7 7 0 0 1 13.69 18.79L13.65 21.36A9.5 9.5 0 0 1 10.35 21.36L10.31 18.79A7 7 0 0 1 8.39 18L6.55 19.78A9.5 9.5 0 0 1 4.22 17.45L6 15.61A7 7 0 0 1 5.21 13.69L2.64 13.65A9.5 9.5 0 0 1 2.64 10.35L5.21 10.31A7 7 0 0 1 6 8.39L4.22 6.55A9.5 9.5 0 0 1 6.55 4.22L8.39 6A7 7 0 0 1 10.31 5.21Z"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Settings</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <main class="main" id="main">
+
+        
+
+        <div class="page-head">
+
+            <h1>Settings</h1>
+
+            <p>Manage your personal profile, AI configurations and workspace preferences.</p>
+
+        </div>
+
+
+
+        <div class="settings-grid">
+
+
+
+            <!-- ---------- Profile ---------- -->
+
+            <section class="card" aria-labelledby="profile-heading">
+
+                <h2 class="card-title" id="profile-heading">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+
+                    Profile
+
+                </h2>
+
+
+
+                <div class="avatar-row">
+
+                    <span class="avatar" aria-hidden="true">RH</span>
+
+                    <button class="ghost-button" type="button">Upload new photo</button>
+
+                    <button class="ghost-button" type="button">Remove photo</button>
+
+                </div>
+
+
+
+                <div class="field-group">
+
+                    <label class="field-label" for="full-name">Full name</label>
+
+                    <input class="text-input" id="full-name" type="text" value="Rhaenyra Targaryen" autocomplete="name">
+
+                </div>
+
+
+
+                <div class="field-group">
+
+                    <label class="field-label" for="email">Email address</label>
+
+                    <input class="text-input" id="email" type="email" value="demo@example.com" autocomplete="email">
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ---------- AI preferences ---------- -->
+
+            <section class="card" aria-labelledby="ai-heading">
+
+                <h2 class="card-title" id="ai-heading">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+
+                    AI Preferences
+
+                </h2>
+
+
+
+                <div class="field-group">
+
+                    <label class="field-label" for="model">Default model</label>
+
+                    <div class="select-wrap">
+
+                        <select class="select-input" id="model">
+
+                            <option>Gemini Flash (Workspace Optimised)</option>
+
+                            <option>Gemini Flash-Lite</option>
+
+                            <option>Groq / Llama</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="field-group">
+
+                    <label class="field-label" for="style">Response style</label>
+
+                    <div class="select-wrap">
+
+                        <select class="select-input" id="style">
+
+                            <option>Technical &amp; concise</option>
+
+                            <option>Conversational</option>
+
+                            <option>Detailed</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="toggle-row">
+
+                    <span class="label-block">
+
+                        <strong>Long-form generation</strong>
+
+                        <p>Allow detailed synthesis responses</p>
+
+                    </span>
+
+                    <span class="switch">
+
+                        <input type="checkbox" id="longform" role="switch" checked>
+
+                        <label class="sr-only" for="longform">Long-form generation</label>
+
+                        <span class="track" aria-hidden="true"></span>
+
+                        <span class="thumb" aria-hidden="true"></span>
+
+                    </span>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ---------- Appearance ---------- -->
+
+            <section class="card" aria-labelledby="appearance-heading">
+
+                <h2 class="card-title" id="appearance-heading">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg>
+
+                    Appearance
+
+                </h2>
+
+
+
+                <p class="field-label" id="theme-label">Theme mode</p>
+
+                <div class="theme-switch" role="group" aria-labelledby="theme-label">
+
+                    <button class="theme-option" type="button" data-theme="light" aria-pressed="false">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+
+                    Light theme
+
+                    </button>
+
+                    <button class="theme-option" type="button" data-theme="dark" aria-pressed="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+
+                    Dark theme
+
+                    </button>
+
+                </div>
+
+
+
+                <p class="field-label" id="accent-label">Accent colour</p>
+
+                <div class="accent-row" role="group" aria-labelledby="accent-label">
+
+                    <button class="accent-dot" type="button" style="background:#c8f36a" aria-label="Lime accent" aria-pressed="true"></button>
+
+                    <button class="accent-dot" type="button" style="background:#6aa9f3" aria-label="Blue accent" aria-pressed="false"></button>
+
+                    <button class="accent-dot" type="button" style="background:#f3a08f" aria-label="Coral accent" aria-pressed="false"></button>
+
+                    <button class="accent-dot" type="button" style="background:#7fe3d8" aria-label="Teal accent" aria-pressed="false"></button>
+
+                    <button class="accent-dot" type="button" style="background:#cfe8a8" aria-label="Sage accent" aria-pressed="false"></button>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ---------- Notifications ---------- -->
+
+            <section class="card" aria-labelledby="notify-heading">
+
+                <h2 class="card-title" id="notify-heading">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 6-2.5 7-2.5 7h17S18 14 18 8Z"/><path d="M10.5 20a2 2 0 0 0 3 0"/></svg>
+
+                    Notifications
+
+                </h2>
+
+
+
+                <div class="toggle-row">
+
+                    <span class="label-block">
+
+                        <strong>Email notifications</strong>
+
+                        <p>Workspace digest and major updates</p>
+
+                    </span>
+
+                    <span class="switch">
+
+                        <input type="checkbox" id="notify-email" role="switch" checked>
+
+                        <label class="sr-only" for="notify-email">Email notifications</label>
+
+                        <span class="track" aria-hidden="true"></span>
+
+                        <span class="thumb" aria-hidden="true"></span>
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="toggle-row">
+
+                    <span class="label-block">
+
+                        <strong>Push notifications</strong>
+
+                        <p>Immediate alerts on action tasks</p>
+
+                    </span>
+
+                    <span class="switch">
+
+                        <input type="checkbox" id="notify-push" role="switch" checked>
+
+                        <label class="sr-only" for="notify-push">Push notifications</label>
+
+                        <span class="track" aria-hidden="true"></span>
+
+                        <span class="thumb" aria-hidden="true"></span>
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="toggle-row">
+
+                    <span class="label-block">
+
+                        <strong>In-app banners</strong>
+
+                        <p>Assistant tips and status updates</p>
+
+                    </span>
+
+                    <span class="switch">
+
+                        <input type="checkbox" id="notify-banner" role="switch">
+
+                        <label class="sr-only" for="notify-banner">In-app banners</label>
+
+                        <span class="track" aria-hidden="true"></span>
+
+                        <span class="thumb" aria-hidden="true"></span>
+
+                    </span>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ---------- Connected apps ---------- -->
+
+            <section class="card" aria-labelledby="apps-heading">
+
+                <h2 class="card-title" id="apps-heading">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h6v6h-6zM14.5 7.5h6v6h-6zM3.5 16.5h6v4h-6zM14.5 16.5h6v4h-6z"/></svg>
+
+                    Connected Apps
+
+                </h2>
+
+
+
+                <div id="connected-apps">
+
+                    <p style="color:var(--text-muted);font-size:.86rem">Loading connected apps…</p>
+
+                </div>
+
+
+
+                <button class="link-button" type="button">+ Connect new app</button>
+
+
+
+                <p class="note-strip">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+
+                    Prototype using mock workspace data. No live accounts are connected.
+
+                </p>
+
+            </section>
+
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<script src="js/api-client.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

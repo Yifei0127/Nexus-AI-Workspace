@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0", viewport-fit="cover">
+
+    <meta name="description" content="Nexus — a unified AI workspace assistant that answers questions across Gmail, Calendar, Notion and Slack from one place.">
+
+    <title>Nexus — Unified AI Workspace Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="css/attention-panel.css">
+
+</head>
+
+<body>
+
+
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+
+
+<div class="shell">
+
+
+
+    <!-- ====================== Sidebar ====================== 
+
+        Collapses to icons below 1080px and to a bottom bar below 720px.
+
+        Every link keeps a title and an aria-label so the destination is
+
+        still available once the visible text is hidden. -->
+
+    <nav class="sidebar" aria-label="Workspace navigation">
+
+        <ul class="nav-list">
+
+            <li>
+
+                <a class="nav-link" href="index.html" aria-current="page" aria-label="Home" title="Home" >
+
+                    <span class="nav-icon" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Home</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Gmail" title="Gmail">
+
+                    <span class="nav-icon badge-gmail" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Gmail</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Calendar" title="Calendar">
+
+                    <span class="nav-icon badge-calendar" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Calendar</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Notion" title="Notion">
+
+                    <span class="nav-icon badge-notion" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 16V8l6 8V8"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Notion</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="Slack" title="Slack">
+
+                    <span class="nav-icon badge-slack" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M10 7.5l-1 6M15 7.5l-1 6M8 9h8.5M7.5 12h8.5"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Slack</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="#" aria-label="History" title="History">
+
+                    <span class="nav-icon" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8.3"/><path d="M3 3.5v4.8h4.8"/><path d="M12 7.5V12l3 2"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">History</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a class="nav-link" href="settings.html" aria-label="Settings" title="Settings">
+
+                    <span class="nav-icon" aria-hidden="true">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M10.31 5.21L10.35 2.64A9.5 9.5 0 0 1 13.65 2.64L13.69 5.21A7 7 0 0 1 15.61 6L17.45 4.22A9.5 9.5 0 0 1 19.78 6.55L18 8.39A7 7 0 0 1 18.79 10.31L21.36 10.35A9.5 9.5 0 0 1 21.36 13.65L18.79 13.69A7 7 0 0 1 18 15.61L19.78 17.45A9.5 9.5 0 0 1 17.45 19.78L15.61 18A7 7 0 0 1 13.69 18.79L13.65 21.36A9.5 9.5 0 0 1 10.35 21.36L10.31 18.79A7 7 0 0 1 8.39 18L6.55 19.78A9.5 9.5 0 0 1 4.22 17.45L6 15.61A7 7 0 0 1 5.21 13.69L2.64 13.65A9.5 9.5 0 0 1 2.64 10.35L5.21 10.31A7 7 0 0 1 6 8.39L4.22 6.55A9.5 9.5 0 0 1 6.55 4.22L8.39 6A7 7 0 0 1 10.31 5.21Z"/></svg>
+
+                    </span>
+
+                    <span class="nav-label">Settings</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+<!-- ======================= Main =========================-->
+
+<main class="main" id="main">
+
+
+
+    <div class="topbar">
+
+        <div class="brand">
+
+            <span class="brand-mark" aria-hidden="true">N</span>
+
+            <div>
+
+                <h1>Nexus</h1>
+
+                <p>Your Unified AI Workspace Assistant</p>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="attention">
+
+            <!-- Needs attention: header button -->
+
+            <button class="attention-button" id="attention-button" type="button" aria-expanded="false" aria-controls="attention-panel" aria-label="0 tasks need attention">
+
+                <span aria-hidden="true">🔔</span>
+
+                <span class="attention-badge" id="attention-count">0</span>
+
+            </button>
+
+
+
+            <!-- Needs attention: panel (starts hidden). Contents are built by attention-panel.js -->
+
+            <div class="attention-panel" id="attention-panel" hidden>
+
+                <div id="attention-root"></div>
+
+
+
+                <button class="attention-close" id="attention-close" type="button">Close</button>
+
+            </div>
+
+        </div>
+
+
+
+        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span> Nexus AI Assistant Active</p>
+
+    </div>
+
+
+
+<!-- ---------------- Home view ------------------>
+
+<div id="home-view">
+
+    
+
+    <div class="home-grid">
+
+        
+
+        <section class="ask-card-with-snapshot">
+
+
+
+            <section class="card ask-card" aria-labelledby="ask-heading">
+
+                <p class="greeting">Hello, Rhaenyra!</p>
+
+                <h2 id="ask-heading">How can I help you today?</h2>
+
+                
+
+                <form class="ask-form">
+
+                    <div class="ask-row">
+
+                        <label class="sr-only" for="question">Ask Nexus a question about your connected apps</label>
+
+                        <div class="input-wrap">
+
+                            <input id="question" name="question" type="text" autocomplete="off" placeholder="What is due this week?">
+
+                        <button class="mic-button" id="mic-button" type="button" aria-label="Ask using your microphone" title="Ask using your microphone">
+
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+
+                        </button>
+
+                        </div>
+
+                        <button class="primary-button" type="submit">
+
+                            <span class="ask-spark" aria-hidden="true">&#10022;</span>
+
+                            Ask Nexus
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <p class="voice-status" id="voice-status" role="status" aria-live="polite"></p>
+
+
+
+                <div class="chips">
+
+                    <button class="chip" type="button" data-question="What are my priorities for today?">What are my priorities for today?</button>
+
+                    <button class="chip" type="button" data-question="Latest project notes & updates">Latest project notes & updates</button>
+
+                </div>
+
+            </section>
+
+
+
+            <section class="card" aria-labelledby="snapshot-heading">
+
+                <h2 class="card-title" id="snapshot-heading">Today&rsquo;s Snapshot</h2>
+
+                <p class="card-subtitle">A live pulse across your workspace</p>
+
+                <ul class="snapshot-list">
+
+                    <li class="snapshot-high">
+
+                        <span class="stat-label">High Priority</span>
+
+                        <span class="stat-value">3</span>
+
+                    </li>
+
+                    <li class="snapshot-open">
+
+                        <span class="stat-label">Open</span>
+
+                        <span class="stat-value">5</span>
+
+                    </li>
+
+                    <li class="snapshot-done">
+
+                        <span class="stat-label">Completed</span>
+
+                        <span class="stat-value">2</span>
+
+                    </li>
+
+                </ul>
+
+            </section>
+
+        
+
+        </section>
+
+        
+
+        <section class="card" aria-labelledby="tasks-heading">
+
+            <div class="items-head">
+
+                <h2 class="card-title" id="tasks-heading" style="margin:0">Your Tasks</h2>
+
+                <span class="items-status" id="items-status" role="status" aria-live="polite"></span>
+
+            </div>
+
+
+
+            <!-- CREATE -->
+
+            <form id="item-form" class="item-form">
+
+                <div class="item-form-row">
+
+                    <label class="sr-only for="new-title">Task title</label>
+
+                    <input class="text-input" id="new-title" type="text" required
+
+                    max="300" placeholder="Add a task&hellip;">
+
+                </div>
+
+                <div class="item-form-row item-form-row-split">
+
+                    <span>
+
+                        <label class="field-label" for="new-due">Due</label>
+
+                        <input class="text-input" id="new-due" type="datetime-local">
+
+                    </span>
+
+                    <span>
+
+                        <label class="field-label" for="new-priority">Priority</label>
+
+                        <div class="select-wrap">
+
+                            <select class="select-input" id="new-priority">
+
+                                <option value="high">High</option>
+
+                                <option value="medium">Medium</option>
+
+                                <option value="low">Low</option>
+
+                            </select>
+
+                        </div>
+
+                    </span>
+
+                    <button class="primary-button" type="submit">Add Task</button>
+
+                </div>
+
+            </form>
+
+
+
+            <div class="items-filter" role="group"
+
+            aria-label="Filter tasks">
+
+                <button class="chip" type="button" data-status="open" aria-pressed="true">Open</button>
+
+                <button class="chip" type="button" data-status="done" aria-pressed="false">Done</button>
+
+                <button class="chip" type="button" data-status="all" aria-pressed="false">All</button>
+
+            </div>
+
+
+
+            <!-- READ, UPDATE and DELETE all happen inside this list-->
+
+            <ul class="items-list" id="items-list"></ul>
+
+        </section>
+
+
+
+    </div>
+
+</div>
+
+
+
+<!-- ----------------Conversation view ---------------
+
+    aria-live announces the assistant's answer to screen reader users when it appears, since it arrives without a page change.-->
+
+<div id="conversation-view" class="conversation-view" hidden aria-live="polite">
+
+    
+
+    <button class="back-link" type="button" id="back-button">
+
+        <span aria-hidden="true">&larr;</span>
+
+        <span class="sr-only">Back to tasks</span>
+
+    </button>
+
+
+
+    <p class="user-bubble">
+
+        <span id="asked-question">What is due this week?</span>
+
+        <span class="user-avatar" aria-hidden="true">
+
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+
+        </span>
+
+    </p>
+
+
+
+    <section class="card assistant-card" aria-label="Nexus assistant response">
+
+        <p class="assistant-label"><span aria-hidden="true">&#10022;</span> Nexus Assistant</p>
+
+
+
+        <p class="assistant-summary" id="assistant-summary"></p>
+
+
+
+        <h2 class="tasks-heading">This Week&rsquo;s Tasks</h2>
+
+
+
+        <ul class="task=list" id="task=list"></ul>
+
+
+
+        <p class="trace-line" id="trace-line"></p>
+
+
+
+        <div class="actions-block">
+
+            <p class="actions-label" id="actions-label">Suggested actions</p>
+
+            <div class="chips" role="group" aria-labelledby="actions-label">
+
+                <button class="chip" type="button">Reschedule Friday standup</button>
+
+                <button class="chip" type="button">Mark Notions tasks complete</button>
+
+                <button class="chip" type="button">Draft reply to Sarah</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <form class="followup" id="followup-form">
+
+        <div class="ask-row">
+
+            <label class="sr-only" for="followup-input">Ask a follow-up question</label>
+
+            <div class="input-wrap">
+
+                <input id="followup-input" type="text" autocomplete="off" placeholder="Ask a follow-up question&hellip;">
+
+                <button class="mic-button" id="followup-mic-button" aria-label="Ask a follow-up using your microphone" title="Ask using your microphone">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+
+                </button>
+
+            </div>
+
+            <button class="primary-button" type="submit">Ask Nexus</button>
+
+        </div>
+
+    </form>
+
+</div>
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+<script src="js/api-client.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/api.js"></script>
+
+<script src="js/attention-panel.js"></script>
+
+<script src="js/attention.js"></script>
+
+</body>
+
+</html>

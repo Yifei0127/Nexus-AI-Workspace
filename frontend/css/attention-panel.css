@@ -1,0 +1,41 @@
+/* Needs attention: contents built by attention-panel.js.
+   Adapted to the Nexus theme tokens, so it follows light and dark mode.
+   The outer .attention-panel in styles.css provides the background,
+   border and padding, so this component draws none of its own. */
+.nx-attention { color: var(--text); font: inherit; overflow-wrap: anywhere; min-width: 0; }
+.nx-attention [hidden] { display: none !important; }
+.nx-attention * { box-sizing: border-box; }
+.nx-attention h2, .nx-attention h3, .nx-attention p { margin: 0; color: inherit; }
+
+.nx-attention__header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.nx-attention h2 { font-size: 1.15rem; }
+.nx-attention h3 { font-size: 1rem; }
+
+.nx-attention__refresh {
+  font: inherit; color: var(--text); background: var(--card);
+  border: 1px solid var(--line-strong); border-radius: var(--radius-pill);
+  padding: 8px 14px; min-height: 44px; cursor: pointer;
+}
+
+.nx-attention__status { margin-top: 12px !important; color: var(--text-muted); font-size: 0.9rem; }
+.nx-attention__error {
+  margin-top: 12px !important; padding: 12px;
+  border: 1px solid var(--pri-high); border-radius: var(--radius-sm); background: var(--card);
+}
+
+.nx-attention__group { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px; }
+.nx-attention__hint, .nx-attention__meta { color: var(--text-muted) !important; font-size: 0.85rem; }
+.nx-attention__list { list-style: none; margin: 10px 0 0; padding: 0; }
+.nx-attention__task {
+  background: var(--card); border-left: 4px solid var(--accent);
+  padding: 10px 12px; margin-top: 8px; border-radius: var(--radius-sm);
+}
+.nx-attention__group[data-bucket="overdue"] .nx-attention__task { border-left-color: var(--pri-high); }
+.nx-attention__group[data-bucket="dueSoon"] .nx-attention__task { border-left-color: var(--pri-med); }
+.nx-attention__title { font-weight: 600; white-space: pre-wrap; }
+.nx-attention__empty { margin-top: 10px !important; color: var(--text-muted) !important; }
+
+@media (forced-colors: active) {
+  .nx-attention__task, .nx-attention__error { border: 1px solid CanvasText; }
+  .nx-attention__refresh { border: 1px solid ButtonText; }
+}

@@ -1,0 +1,24 @@
+# Credentials — never commit
+.env
+*.pem
+*.key
+
+# Local database and logs
+backend/db/nexus.db
+backend/db/*.sqlite
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

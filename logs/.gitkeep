@@ -1,0 +1,3 @@
+The request log is written here at runtime. The directory is kept in the
+submission so the application can start without creating it; the log file
+itself is excluded by .gitignore and is not part of the deliverable.
